@@ -3,13 +3,13 @@ module github.com/jwx-go/asmbase64/v4
 go 1.26.10
 
 require (
-	github.com/lestrrat-go/jwx/v4 v4.6.0
+	github.com/lestrrat-go/jwx/v4 v4.7.2
 	github.com/segmentio/asm v1.2.1
 	github.com/stretchr/testify v1.12.1
 )
 
 require (
-	github.com/lestrrat-go/dsig v1.4.0 // indirect
+	github.com/lestrrat-go/dsig v1.5.0 // indirect
 	github.com/lestrrat-go/option/v3 v3.0.0-alpha1 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/sys v0.42.0 // indirect
